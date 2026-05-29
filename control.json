@@ -1,0 +1,9 @@
+{
+  "default": {
+    "enabled": true,
+    "min_version": "0.1.0",
+    "message": null,
+    "check_interval_seconds": 3600
+  },
+  "installs": {}
+}
