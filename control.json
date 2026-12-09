@@ -1,7 +1,8 @@
 {
   "default": {
     "enabled": true,
-    "min_version": "0.1.0",
+    "min_version": "0.3.45",
+    "windows_min_version": "0.3.45",
     "message": null,
     "check_interval_seconds": 3600
   },
